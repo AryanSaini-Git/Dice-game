@@ -39,3 +39,24 @@ footer {
   font-family: 'Indie Flower', cursive;
 
 }
+
+.refresh-btn {
+  margin-top: 30px;
+  padding: 15px 35px;
+  font-size: 1.5rem;
+  font-family: 'Indie Flower', cursive;
+  color: #393E46;
+  background-color: #4ECCA3;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.refresh-btn:hover {
+  background-color: #45b892;
+}
+
+.refresh-btn:active {
+  transform: scale(0.95);
+}
